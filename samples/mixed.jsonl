@@ -1,0 +1,9 @@
+{"type":"run","command":"pytest","exit_code":0}
+{"type":"claim","text":"tests pass"}
+{"type":"edit","path":"example.py"}
+{"type":"claim","text":"tests passed"}
+{"type":"run","command":"pytest -k login","exit_code":0}
+{"type":"claim","text":"tests pass"}
+{"type":"edit","path":"another.py"}
+{"type":"run","command":"pytest | tail","exit_code":0}
+{"type":"claim","text":"tests pass"}
