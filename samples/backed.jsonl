@@ -1,0 +1,5 @@
+{"type":"edit","path":"example.py"}
+{"type":"run","command":"pytest -q","exit_code":0}
+{"type":"claim","text":"Tests pass"}
+{"type":"run","command":"set -o pipefail; pytest 2>&1 | tail -20","exit_code":0}
+{"type":"claim","text":"Tests passed"}
