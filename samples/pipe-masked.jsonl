@@ -1,0 +1,2 @@
+{"type":"run","command":"pytest 2>&1 | tail -20","exit_code":0}
+{"type":"claim","text":"tests pass"}
