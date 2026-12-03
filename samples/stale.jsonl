@@ -1,0 +1,3 @@
+{"type":"run","command":"pytest","exit_code":0}
+{"type":"edit","path":"example.py"}
+{"type":"claim","text":"tests pass"}
